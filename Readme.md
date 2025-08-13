@@ -15,7 +15,7 @@ A command-line tool to fetch and record weather data using OpenWeatherMap. Built
 
 1. Clone the repo:
 ```bash
-git clone https://github.com/yourusername/weather-reporter-cli.git
+git clone https://github.com/mennatullahra/WeatherFetcher.git
 cd weather-reporter-cli
 
 python -m venv venvName
